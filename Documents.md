@@ -2,4 +2,4 @@
   * https://github.com/crazycodeboy/react-native-splash-screen/issues/241
 * Icon maker:
   * https://makeappicon.com/
-  * https://romannurik.github.io/AndroidAssetStudio/index.html
+  * https://developer.android.com/studio/write/image-asset-studio#access
