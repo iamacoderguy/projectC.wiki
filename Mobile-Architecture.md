@@ -19,5 +19,5 @@ src
     |---strings.ts
     |---R.ts
 ```
-
+![Mobile Architecture](files/mobileArchitecture.png)
 
