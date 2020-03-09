@@ -35,8 +35,19 @@ refs:
 * https://medium.com/@alexmngn/why-react-developers-should-modularize-their-applications-d26d381854c1
 * https://www.freecodecamp.org/news/how-to-structure-your-project-and-manage-static-resources-in-react-native-6f4cfc947d92/
 
-# Isolating Redux Sub-Apps
-Because the architecture requires isolation in features so that we use [https://redux.js.org/recipes/isolating-redux-sub-apps](Isolating Redux Sub-Apps Recipe) to integrate redux in each feature.
+# App navigation
+The app contains different stages (e.g loading, authenticating, accepting terms of service, in-app, etc.). Each stage will be rendered only the stage's condition is satisfied.
+* We define stages in `src/RootStack.tsx`
+* We check stages' conditions and do some other actions in `src/RootStack.container.ts`
+* We intended to use SwitchNavigator in this case, but it doesn't exist in react-navigation 5.x. The current code is recommended (https://reactnavigation.org/docs/upgrading-from-4.x/#switch-navigator).
+
+# Structure of each feature
+It depends on how big a feature is so that
+* We can place all files in the feature's folder, or use sub-folders (for storing a sub-feature or just a screen)
+* We can integrate different technologies in features because they're isolated (e.g. we can use redux, redux-saga, redux-thunk, or [just saga](https://redux-saga.js.org/docs/api/#runsagaoptions-saga-args), etc.)
+
+# Isolating a feature's redux
+Because the architecture requires isolation in features so that we use  [Isolating Redux Sub-Apps Recipe](https://redux.js.org/recipes/isolating-redux-sub-apps) to integrate redux in each feature.
 
 # Saga Orchestrator
-It is inspired by the Service orchestration pattern (https://stackoverflow.com/questions/4127241/orchestration-vs-choreography). We will use the pattern while redux-saga in this project.
+It is inspired by the Service orchestration pattern (https://stackoverflow.com/questions/4127241/orchestration-vs-choreography). We will use the pattern while using redux-saga in this project.
