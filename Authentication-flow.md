@@ -25,3 +25,13 @@ According to the document at https://auth0.com/docs/design/browser-based-vs-nati
 * Etc.
 
 However, we will choose the Native login flow to get an opportunity of practicing mobile UI implementation 😂.
+
+## Configurations
+Go through this page https://auth0.com/docs/getting-started/the-basics for:
+* Learning the basic terms
+* Setting up an account, tenants, and domains
+
+Go through this page https://auth0.com/docs/architecture-scenarios/mobile-api/part-2 for:
+* Setting up an application and an API
+* Installing the authorization extension
+* Configuring permissions and roles
