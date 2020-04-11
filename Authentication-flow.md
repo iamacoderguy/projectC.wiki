@@ -35,3 +35,21 @@ Go through this page https://auth0.com/docs/architecture-scenarios/mobile-api/pa
 * Setting up an application and an API
 * Installing the authorization extension
 * Configuring permissions and roles
+
+## Implementation
+Go through this page https://auth0.com/docs/quickstart/native/react-native for:
+* Installing dependencies
+* Configuring for Android and iOS
+* Getting started to the Universal login flow
+
+Go through this source code https://github.com/auth0-samples/auth0-react-native-sample/tree/Embedded/01-Custom-Form, at `./app/components/Login.js` to see an example of the Native login flow.
+
+For more details of the `react-native-auth0` APIs, please refer to https://github.com/auth0/react-native-auth0
+
+Basically, in the Native login flow:
+* The app will create the login form by itself instead of using Auth0 form at step 4
+* The app will call authenticate API with parameters such as credentials, scope, etc.
+* The SDK will help us handle the Code Verifier and the Code Challenge at step 2
+* The SDK will help us exchange the user's credentials, code verifier and code challenge with the access token
+* The Access Token contains basic information of the user such as id, permission, etc.
+* To get more information about the user, we can use getUser http://auth0.github.io/react-native-auth0/Users.html#.getUser
