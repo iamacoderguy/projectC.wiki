@@ -32,7 +32,7 @@ Go through this page https://auth0.com/docs/getting-started/the-basics for:
 * Setting up an account, tenants, and domains
 
 Go through this page https://auth0.com/docs/architecture-scenarios/mobile-api/part-2 for:
-* Setting up an application and an API
+* Setting up an application
 * Installing the authorization extension
 * Configuring permissions and roles
 
@@ -53,3 +53,16 @@ Basically, in the Native login flow:
 * The SDK will help us exchange the user's credentials, code verifier and code challenge with the access token
 * The Access Token contains basic information of the user such as id, permission, etc.
 * To get more information about the user, we can use getUser http://auth0.github.io/react-native-auth0/Users.html#.getUser
+
+# Backend Implementation
+## Configurations
+Go through this page https://auth0.com/docs/architecture-scenarios/mobile-api/part-2 for:
+* Setting up an API
+* Installing the authorization extension (if not yet)
+* Configuring permissions and roles
+
+## Implementation
+Go through this page https://auth0.com/docs/quickstart/backend/nodejs#validate-access-tokens for:
+* Installing dependencies
+* Setting up a middleware to validate the access token sent by the application at step 10
+* Integrating the middleware to do authorization for our APIs
